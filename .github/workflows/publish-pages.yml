@@ -50,7 +50,7 @@ jobs:
       - name: Build application
         working-directory: source
         run: npm run build -- --base="$PAGES_BASE"
-      - name: Resolve output, fix absolute media paths, add SPA fallback
+      - name: Resolve output, fix logo paths in the bundle only, add SPA fallback
         run: |
           OUT=""
           for d in dist client/dist dist/public docs; do
@@ -62,9 +62,10 @@ jobs:
             done
           fi
           test -n "$OUT" || { echo "No build output found"; ls source; exit 1; }
-          grep -rl '"/images/' "$OUT" | xargs -r sed -i "s|\"/images/|\"${PAGES_BASE}images/|g"
-          grep -rl '"/videos/' "$OUT" | xargs -r sed -i "s|\"/videos/|\"${PAGES_BASE}videos/|g"
-          grep -rl '"/kcrh-' "$OUT" | xargs -r sed -i "s|\"/kcrh-|\"${PAGES_BASE}kcrh-|g"
+          for f in kcrh-lockup.svg kcrh-badge.jpg og-kcrh.svg; do
+            grep -rl "\"/$f\"" "$OUT/assets" | xargs -r sed -i "s|\"/$f\"|\"${PAGES_BASE}$f\"|g"
+          done
+          grep -rl '"/images/' "$OUT/assets" | xargs -r sed -i "s|\"/images/|\"${PAGES_BASE}images/|g"
           cp "$OUT/index.html" "$OUT/404.html"
           touch "$OUT/.nojekyll"
           echo "OUT=$OUT" >> "$GITHUB_ENV"
