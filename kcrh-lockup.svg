@@ -1,0 +1,22 @@
+<svg width="820" height="252" viewBox="0 0 820 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="252" rx="36" fill="url(#paint0_linear)"/>
+  <rect x="1" y="1" width="818" height="250" rx="35" stroke="url(#paint1_linear)" stroke-opacity="0.42" stroke-width="2"/>
+  <rect x="44" y="50" width="104" height="152" rx="22" fill="#060A12"/>
+  <rect x="58" y="65" width="20" height="110" rx="10" fill="#C9A15B"/>
+  <rect x="86" y="65" width="20" height="110" rx="10" fill="#466DDB"/>
+  <rect x="114" y="65" width="20" height="110" rx="10" fill="#C9A15B"/>
+  <path d="M56 190H136" stroke="#E8EDF5" stroke-opacity="0.76" stroke-width="8" stroke-linecap="round"/>
+  <text x="182" y="88" fill="#C9A15B" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6">CHABOT COLLEGE RADIO</text>
+  <text x="182" y="154" fill="#F5F7FB" font-family="Cormorant Garamond, Georgia, serif" font-size="76" font-weight="700">KCRH 89.9 FM</text>
+  <text x="182" y="197" fill="#90A9EE" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5">THE EAST BAY'S BEST VARIETY</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="410" y1="0" x2="410" y2="252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101623"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="0" y1="0" x2="820" y2="252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9A15B"/>
+      <stop offset="1" stop-color="#466DDB"/>
+    </linearGradient>
+  </defs>
+</svg>

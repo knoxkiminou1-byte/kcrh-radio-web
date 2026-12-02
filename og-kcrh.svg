@@ -1,0 +1,27 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#04070F"/>
+  <circle cx="210" cy="116" r="180" fill="#2F63FF" fill-opacity="0.14"/>
+  <circle cx="1018" cy="116" r="160" fill="#D3A94F" fill-opacity="0.12"/>
+  <rect x="44" y="44" width="1112" height="542" rx="32" fill="url(#paint0_linear)"/>
+  <rect x="44.75" y="44.75" width="1110.5" height="540.5" rx="31.25" stroke="url(#paint1_linear)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M88 518C148 490 208 490 268 518C328 546 388 546 448 518C508 490 568 490 628 518C688 546 748 546 808 518C868 490 928 490 988 518C1048 546 1108 546 1168 518" stroke="#2F63FF" stroke-opacity="0.32" stroke-width="4"/>
+  <path d="M88 472C148 444 208 444 268 472C328 500 388 500 448 472C508 444 568 444 628 472C688 500 748 500 808 472C868 444 928 444 988 472C1048 500 1108 500 1168 472" stroke="#D3A94F" stroke-opacity="0.25" stroke-width="4"/>
+  <text x="94" y="170" fill="#D3A94F" font-family="Sora, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">CHABOT COLLEGE STUDENT MEDIA</text>
+  <text x="94" y="286" fill="#EDF3FF" font-family="Sora, Arial, sans-serif" font-size="120" font-weight="800">KCRH 89.9 FM</text>
+  <text x="94" y="360" fill="#4D79FF" font-family="Space Grotesk, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="10">THE EAST BAY'S BEST VARIETY</text>
+  <text x="94" y="438" fill="#D8E4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="28">
+    Student-powered East Bay radio for music, culture, news, sports, and community.
+  </text>
+  <rect x="94" y="478" width="210" height="56" rx="28" fill="#2F63FF"/>
+  <text x="132" y="513" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">LISTEN LIVE</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="600" y1="44" x2="600" y2="586" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B132B"/>
+      <stop offset="1" stop-color="#060B18"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="44" y1="44" x2="1156" y2="586" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D3A94F"/>
+      <stop offset="1" stop-color="#2F63FF"/>
+    </linearGradient>
+  </defs>
+</svg>
